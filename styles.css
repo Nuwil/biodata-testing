@@ -1,0 +1,45 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+#hero-page {
+    width: 100%;
+    height: 100vh;
+}
+
+.container {
+    padding: 10px 20%;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+
+
+.hero-bio-info {
+    background: red;
+    width: 100%;
+    height: auto;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem
+}
+
+.hero-right-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-bio-info .hero-right-info {
+    background: green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10rem;
+    width: 10rem
+}

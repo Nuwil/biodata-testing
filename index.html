@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>BioData</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            font-family: sans-serif;
+        }
+
+        #hero-page {
+            width: 100%;
+            height: 100vh;
+        }
+
+        .container {
+            padding: 10px 20%;
+            display: flex;
+            flex-direction: column;
+
+        }
+
+        .hero-bio-info {
+            background: red;
+            width: 100%;
+            height: auto;
+            padding: 1rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 2rem
+        }
+
+        .hero-right-info {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-bio-info .hero-right-info {
+            background: green;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 10rem;
+            width: 10rem
+        }
+    </style>
+</head>
+
+<body>
+    <div id="hero-page">
+        <div class="container">
+            <div class="hero-header">
+                <?php
+                echo "<h1>BIO DATA</h1>";
+                ?>
+            </div>
+            <form action="" method="POST">
+                <H1>Biodata</h1>
+                Name:<input type=text name="name1"><br><br>
+                Address: <textarea name=address> </textarea><br><br>
+                Age: <input type=text name=age><br><br>
+                Phone: <input type=text name=phone><br><br>
+                Email: <input type=text name=email><br><br>
+                Educational Qualification:<input type=text name=qualification><br>
+                <input type=submit value=Display><br><br>
+            </form>
+        </div>
+    </div>
+    </div>
+</body>
+
+</html>
